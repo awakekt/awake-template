@@ -23,7 +23,7 @@ material3 = "1.11.0-alpha07"
 # every Core module depends on com.awakekt.awake:bom, so the newest Core in the build lifts all of
 # them, a Vulkan release's included. To state the version, implementation(platform("com.awakekt.awake:bom:<awake>")).
 awake = "0.97.0"
-awake-vulkan = "0.1.84"
+awake-vulkan = "0.1.85"
 # The WebGPU backend is not released to Maven Central while it builds on a wgpu4k snapshot; it
 # publishes only snapshots. Keep it on "<awake>-SNAPSHOT", the snapshot of the Core release above,
 # never the next patch.
